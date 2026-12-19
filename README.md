@@ -249,6 +249,8 @@ If you find this library useful, you may also like:
 
 These projects use QR Code Styling: [Saltline Games](https://saltline.games/?utm_source=github), [Kawaiemoji](https://kawaiemoji.com/en?utm_source=github), and [ViGen](https://vigen.app/?utm_source=github).
 
+Also: [Play Block Breakers](https://playblockbreakers.com/?utm_source=github&utm_medium=referral).
+
 ### License
 
 [MIT License](https://raw.githubusercontent.com/aiddroid/qr-code-styling/master/LICENSE). Copyright (c) 2025 Allen

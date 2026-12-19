@@ -247,6 +247,8 @@ If you find this library useful, you may also like:
 - [Character Count Tool](https://mojisuu-kaunto.com)
 - [Cute Emoji & Kaomoji](https://kawaiiemoji.com)
 
+These projects use QR Code Styling: [Saltline Games](https://saltline.games/?utm_source=github), [Kawaiemoji](https://kawaiemoji.com/en?utm_source=github), and [ViGen](https://vigen.app/?utm_source=github).
+
 ### License
 
 [MIT License](https://raw.githubusercontent.com/aiddroid/qr-code-styling/master/LICENSE). Copyright (c) 2025 Allen

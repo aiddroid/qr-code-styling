@@ -4,7 +4,7 @@
 
 JavaScript library for generating QR codes with a logo and styling.
 
-Try it here https://bulk-qr.app
+Try it here https://easyqr.io
 
 If you have issues / suggestions / notes / questions, please open an issue or contact me. Let's create a cool library together.
 
